@@ -1,6 +1,6 @@
-# gb Tile Designer
+# Game Boy Map Builder
 
-With this program you can design sprites for your GameBoy game.
+With this program you can design and build maps for your Game Boy game.
 
 ## Source Code
 
