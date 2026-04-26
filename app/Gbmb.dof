@@ -40,7 +40,7 @@ ExeDescription=
 [Directories]
 OutputDir=
 UnitOutputDir=
-SearchPath=c:\dev\gb;c:\dev\lib\src;c:\dev\lib\ext
+SearchPath=c:..\packages
 Packages=vclx30;VCL30;VclSmp30;vcldb30;vcldbx30;Qrpt30;teeui30;teedb30;tee30;dss30;IBEVNT30;RxCtl;RxTools
 Conditionals=
 DebugSourceDirs=
